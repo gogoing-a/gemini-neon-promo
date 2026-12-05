@@ -1,0 +1,10 @@
+{
+  "name": "gemini-neon-promo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sound": "node scripts/sound.mjs",
+    "render": "node scripts/render.mjs"
+  }
+}

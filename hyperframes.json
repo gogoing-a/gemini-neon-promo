@@ -1,0 +1,8 @@
+{
+  "name": "gemini-neon-promo",
+  "width": 1080,
+  "height": 1080,
+  "fps": 30,
+  "duration": 14.5,
+  "entry": "index.html"
+}
